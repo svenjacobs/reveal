@@ -18,7 +18,7 @@ reveal-core = { module = "com.svenjacobs.reveal:reveal-core", version.ref = "rev
 reveal-shapes = { module = "com.svenjacobs.reveal:reveal-shapes", version.ref = "reveal" }
 compose-multiplatform-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "jetbrains-compose" }
 compose-multiplatform-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "jetbrains-compose" }
-compose-multiplatform-material3 = "org.jetbrains.compose.material3:material3:1.9.0"
+compose-multiplatform-material3 = "org.jetbrains.compose.material3:material3:1.13.0"
 compose-multiplatform-material-icons-extended = "org.jetbrains.compose.material:material-icons-extended:1.7.3"
 compose-multiplatform-components-resources = { module = "org.jetbrains.compose.components:components-resources", version.ref = "jetbrains-compose" }
 
